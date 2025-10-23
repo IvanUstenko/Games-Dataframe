@@ -1,0 +1,45 @@
+Electronic Arts
+PopCap Games, Inc.,Electronic Arts
+PopCap,Electronic Arts
+Ubisoft
+Ubisoft Entertainment
+Square Enix
+Square Enix,Feral Interactive (Mac),Feral Interactive (Linux)
+SEGA
+SEGA,Feral Interactive (Mac),Feral Interactive (Linux)
+SEGA,Feral Interactive (Mac/Linux)
+BANDAI NAMCO Entertainment
+BANDAI NAMCO Entertainment Europe
+Namco Networks America, Inc.
+Activision
+Bethesda Softworks
+2K
+2K,Aspyr (Mac),Aspyr (Linux)
+Take-Two Interactive
+Rockstar Games
+Warner Bros. Interactive Entertainment
+WB Games
+Warner Bros. Interactive Entertainment,Feral Interactive (Mac)
+Capcom
+CAPCOM Co., Ltd.
+CAPCOM CO., LTD
+KOEI TECMO GAMES CO., LTD.
+Microsoft
+Xbox Game Studios
+Sony Interactive Entertainment
+Sony Music Entertainment (Japan) Inc.
+PlayStation Mobile, Inc.
+Sony Pictures Virtual Reality
+CD PROJEKT RED
+Valve
+Disney
+LucasArts
+Lucasfilm
+Lucasfilm,Disney
+LucasArts,Lucasfilm,Disney
+THQ Nordic
+Deep Silver
+NovaLogic,THQ Nordic
+Marvelous
+XSEED Games,Marvelous USA, Inc.
+XSEED Games,Marvelous USA, Inc.,Marvelous
